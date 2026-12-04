@@ -2200,3 +2200,25 @@ body {
   .modal-actions { align-items: stretch; flex-direction: column; }
   .lead-submit { width: 100%; }
 }
+
+
+.brand-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-tagline {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: #64748b;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+@media (max-width: 576px) {
+    .brand-tagline {
+        font-size: 8px;
+        letter-spacing: 0;
+    }
+}
